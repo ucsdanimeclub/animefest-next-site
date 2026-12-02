@@ -163,6 +163,16 @@ body {
   inset: 0;
   opacity: 0.7;
   background-size: 2px 2px;
+  z-index: 0;
+}
+
+.home-hero-image {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  animation: heroSwitch 10s ease-in-out infinite;
+  z-index: 1;
 }
 
 .home-logo {
@@ -171,6 +181,8 @@ body {
   flex-direction: column;
   align-items: center;
   gap: 10px;
+  animation: logoSwitch 10s ease-in-out infinite;
+  z-index: 2;
 }
 
 .home-logo-text {
@@ -198,6 +210,20 @@ body {
 
 .home-ame-logo img {
   width: 262px;
+}
+
+/* Animation to switch between AF27 hero and default hero */
+@keyframes heroSwitch {
+  0%, 40% { opacity: 1; }
+  50%, 90% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+/* Logo only appears alongside default hero */
+@keyframes logoSwitch {
+  0%, 40% { opacity: 0; }
+  50%, 90% { opacity: 1; }
+  100% { opacity: 0; }
 }
 
 /* Date, place and countdown */
@@ -455,9 +481,11 @@ a.home-archive-item:focus-visible {
   }
 }
 
+/* Navigation Bar */
 .navbar.site-nav{
   background: linear-gradient(#141414, #1d1d1d 50%, #141414);
   padding: 32px 0 16px;
+  font-family: "Cal Sans", sans-serif;
 }
 
 .nav-inner { 
@@ -514,19 +542,23 @@ a.home-archive-item:focus-visible {
   margin-left: 24px;
 }
 
-.nav-button-yellow { 
+.event-waiver { 
   background: #f4b942;
+  text-decoration: none;
 }
 
-.nav-button-yellow:hover {
+.event-waiver:hover {
   background: #FFD782;
+  color: inherit;
 }
 
-.nav-button-red { 
-  background: #d9594c; 
+.ticket-website { 
+  background: #d9594c;
+  text-decoration: none; 
 }
 
-.nav-button-red:hover { 
-  background: #E57B75; 
+.ticket-website:hover { 
+  background: #E57B75;
+  color: inherit; 
 }
 

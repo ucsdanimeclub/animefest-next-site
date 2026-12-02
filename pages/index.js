@@ -44,6 +44,7 @@ export default function Home() {
         <div className="home">
             <section className="home-hero">
                 <BackgroundImage src="images/home/noise.png" className="home-noise"/>
+                <BackgroundImage src="images/AF27_Website_Hero.png" className="home-hero-image"/>
                 <div className="home-logo">
                     <h1 className="home-logo-text">
                         <span className="text-red">A</span>NIME<span className="text-red">F</span>EST

@@ -19,7 +19,9 @@ export default function Layout({children}) {
             <Nav navbarScroll className="ms-auto nav-links">
                 <Link href='/#layout' passHref><Nav.Link>Home</Nav.Link></Link>
                 <NavDropdown title="Programming" id="nav-programming-dropdown">
-                    <NavDropdown.Header>West Ballroom</NavDropdown.Header>
+                    Coming Soon!
+                    {/* Temporary way to hide the programming info until everything is confirmed
+
                     <Link href="/exhibitor" passHref><NavDropdown.Item>Exhibitor Hall</NavDropdown.Item></Link>
                     <NavDropdown.Header>East Ballroom</NavDropdown.Header>
                     <Link href="/performances" passHref><NavDropdown.Item>Performances</NavDropdown.Item></Link>
@@ -34,17 +36,29 @@ export default function Layout({children}) {
                     <NavDropdown.Header>Sun God Lounge</NavDropdown.Header>
                     <Link href="/gaming" passHref><NavDropdown.Item>Triton Fighters</NavDropdown.Item></Link>
                     <Link href="/mtg" passHref><NavDropdown.Item>Magic: The Gathering</NavDropdown.Item></Link>
+                    */}
                 </NavDropdown>
+                
                 <NavDropdown title="Info" id="nav-info-dropdown">
-                    <Link href='/food' passHref><NavDropdown.Item>Food</NavDropdown.Item></Link>
+                    <NavDropdown.Header>Food</NavDropdown.Header>
                     <Link href='/rules' passHref><NavDropdown.Item>Rules</NavDropdown.Item></Link>
-                    <Link href='/map_schedule' passHref><NavDropdown.Item>Map and Schedule</NavDropdown.Item></Link>
+                    <NavDropdown.Header>Map and Schedule</NavDropdown.Header>
                     <Link href='/parking' passHref><NavDropdown.Item>Parking</NavDropdown.Item></Link>
+                    
                 </NavDropdown>
+                    
                 <Link href='/#sponsors' passHref><Nav.Link>Sponsor</Nav.Link></Link>
                 <div className="nav-buttons">
-                <span className="nav-button nav-button-yellow">Coming<br/>Soon</span>
-                <span className="nav-button nav-button-red">Coming<br/>Soon</span>
+                <a
+                href="https://ewaivers.ucsd.edu/AF2027" 
+                className="nav-button event-waiver"
+                target="_blank"
+                >Event<br/>Waiver</a>
+                <a
+                href = "https://www.eventbrite.com/e/animefest-2027-tickets-1996419493447" 
+                className="nav-button ticket-website"
+                target="_blank"
+                >Get<br/>Tickets</a>
                 </div>
             </Nav>
         </Navbar.Collapse>
