@@ -27,9 +27,9 @@ export default function Rules() {
                     <li>We will not be taking cash at the door.</li>
                 </ul>
                 <p className="mb-0">All attendees will have to present a completed Event Participant Waiver, which can be
-                    e-signed prior to the convention using this <a
-                        href="https://ewaivers.ucsd.edu/oal94e/waiver/">link</a>. Guardians must sign the waiver for
+                    e-signed prior to the convention (link coming soon). Guardians must sign the waiver for
                     accompanying minors.</p>
+                {/* Link the AF2027 waiver above once it opens (also restore the navbar's Event Waiver button). */}
             </Container>
 
             <Container className="rules-section">
