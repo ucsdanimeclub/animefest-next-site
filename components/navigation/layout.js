@@ -48,12 +48,12 @@ export default function Layout({children}) {
                     
                 <Link href='/#sponsors' passHref><Nav.Link>Sponsor</Nav.Link></Link>
                 <div className="nav-buttons">
-                <a
-                href="https://ewaivers.ucsd.edu/AF2027" 
-                className="nav-button event-waiver"
+                {/* Event waiver isn't open yet. When it is, restore the link and the "Event Waiver" title:
+                href="https://ewaivers.ucsd.edu/AF2027"
                 target="_blank"
-                rel ="noopener noreferrer"
-                >Event<br/>Waiver</a>
+                rel="noopener noreferrer"
+                */}
+                <a className="nav-button event-waiver">Coming<br/>Soon</a>
                 <a
                 href = "https://www.eventbrite.com/e/animefest-2027-tickets-1996419493447" 
                 className="nav-button ticket-website"
