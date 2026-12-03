@@ -43,10 +43,12 @@ export default function Layout({children}) {
                     <Link href='/rules' passHref><NavDropdown.Item>Rules</NavDropdown.Item></Link>
                     <NavDropdown.Header>Map and Schedule</NavDropdown.Header>
                     <Link href='/parking' passHref><NavDropdown.Item>Parking</NavDropdown.Item></Link>
-                    <Link href='/sponsorship' passHref><NavDropdown.Item>Sponsorship Opportunities</NavDropdown.Item></Link>
                 </NavDropdown>
                     
-                <Link href='/#sponsors' passHref><Nav.Link>Sponsor</Nav.Link></Link>
+                <NavDropdown title="Sponsor" id="nav-sponsor-dropdown">
+                    <Link href='/sponsors' passHref><NavDropdown.Item>2026 Sponsors</NavDropdown.Item></Link>
+                    <Link href='/sponsorship' passHref><NavDropdown.Item>Sponsorship Opportunities</NavDropdown.Item></Link>
+                </NavDropdown>
                 <div className="nav-buttons">
                 {/* Event waiver isn't open yet. When it is, restore the link and the "Event Waiver" title:
                 href="https://ewaivers.ucsd.edu/AF2027"
