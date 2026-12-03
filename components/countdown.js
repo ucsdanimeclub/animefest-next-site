@@ -1,6 +1,7 @@
 import {useEffect, useState} from 'react'
 
-const eventStart = new Date("2027-02-13T11:00:00").getTime()
+// 11:00 AM Pacific Standard Time (UTC-8), so the countdown is right in every visitor's time zone
+const eventStart = new Date("2027-02-13T11:00:00-08:00").getTime()
 
 function timeLeft() {
     const seconds = Math.max(0, Math.floor((eventStart - Date.now()) / 1000))
