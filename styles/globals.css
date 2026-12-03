@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow:wght@900&display=swap');
+
 html,
 body {
   padding: 0;
@@ -10,13 +12,105 @@ body {
   box-sizing: border-box;
 }
 
-.footer {
+/* Site footer (Figma: Desktop (Home Page) - 3 > Footer) */
+.site-footer {
   display: flex;
-  flex: 1;
-  padding: 2rem 0;
-  border-top: 1px solid #eaeaea;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 32px 32px 50px;
+  background: #141111;
+  color: #fff;
+  font-family: "Cal Sans", sans-serif;
+  text-align: center;
+}
+
+.footer-icons {
+  display: flex;
+  flex-wrap: wrap;
   justify-content: center;
   align-items: center;
+  gap: 35px;
+}
+
+.footer-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  transition: opacity 0.15s ease;
+}
+
+.footer-icon:hover,
+.footer-icon:focus-visible {
+  opacity: 0.7;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0 50px;
+}
+
+.footer-link {
+  padding: 8px 26px;
+  font-size: 20px;
+  line-height: 1;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.footer-link:hover,
+.footer-link:focus-visible {
+  color: #d9594c;
+}
+
+/* The logo image has empty space above and below; show only the logo band, as in Figma */
+.footer-logo {
+  width: min(480px, 100%);
+  aspect-ratio: 480 / 101;
+  overflow: hidden;
+}
+
+.footer-logo img {
+  display: block;
+  width: 100%;
+  margin-top: -22.93%;
+}
+
+.footer-copyright {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1;
+  letter-spacing: 0.28px;
+}
+
+@media (max-width: 576px) {
+  .site-footer {
+    padding: 32px 16px 40px;
+  }
+
+  .footer-icons {
+    gap: 14px;
+  }
+
+  .footer-links {
+    gap: 4px 8px;
+  }
+
+  .footer-link {
+    padding: 8px 12px;
+    font-size: 16px;
+  }
+
+  .footer-copyright {
+    line-height: 1.4;
+  }
 }
 
 .landing {
@@ -97,3 +191,545 @@ body {
 .text-header {
   color: #492325
 }
+
+/* ---------- Home page ---------- */
+
+.home {
+  --home-black: #0b0b0f;
+  --home-white: #fbfaf5;
+  --home-red: #e64d44;
+  --home-gold: #ffb518;
+  font-family: "Cal Sans", sans-serif;
+  font-size: 20px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  color: var(--home-white);
+  background-color: var(--home-black);
+}
+
+.home h1,
+.home h2,
+.home h3 {
+  font-weight: 400;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.home a {
+  color: inherit;
+}
+
+.text-red {
+  color: var(--home-red);
+}
+
+.text-gold {
+  color: var(--home-gold);
+}
+
+.home-section {
+  padding: 50px 16px;
+}
+
+.home-heading {
+  font-family: "Barlow", sans-serif;
+  font-weight: 700 !important;
+  font-size: clamp(40px, 6vw, 64px);
+  line-height: 1 !important;
+  color: var(--home-gold);
+  margin-bottom: 24px !important;
+}
+
+/* Hero */
+.home-hero {
+  position: relative;
+  min-height: 720px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #0b0b0b;
+}
+
+.home-noise {
+  position: absolute;
+  inset: 0;
+  opacity: 0.7;
+  background-size: 2px 2px;
+  z-index: 0;
+}
+
+.home-hero-image {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  animation: heroSwitch 10s ease-in-out infinite;
+  z-index: 1;
+}
+
+.home-logo {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  animation: logoSwitch 10s ease-in-out infinite;
+  z-index: 2;
+}
+
+.home-logo-text {
+  font-family: "Barlow", sans-serif;
+  font-weight: 900 !important;
+  font-size: clamp(56px, 9vw, 128px);
+  line-height: 1 !important;
+  letter-spacing: 0;
+  text-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.home-logo-bar {
+  width: 100%;
+  height: 6px;
+  background-color: #ffffff;
+}
+
+/* The logo image has empty space above and below, so crop it to the lettering */
+.home-ame-logo {
+  height: 63px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+}
+
+.home-ame-logo img {
+  width: 262px;
+}
+
+/* Animation to switch between AF27 hero and default hero */
+@keyframes heroSwitch {
+  0%, 40% { opacity: 1; }
+  50%, 90% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+/* Logo only appears alongside default hero */
+@keyframes logoSwitch {
+  0%, 40% { opacity: 0; }
+  50%, 90% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+/* Date, place and countdown */
+.home-date {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 48px 16px;
+  text-align: center;
+  background-color: var(--home-black);
+}
+
+.home-date-day {
+  font-size: clamp(36px, 5vw, 64px);
+}
+
+.home-date-place {
+  font-size: clamp(28px, 4vw, 48px);
+  color: var(--home-gold);
+}
+
+.home-date-time {
+  font-size: clamp(22px, 2.5vw, 32px);
+  margin: 0;
+}
+
+.home-date-bar {
+  width: 324px;
+  max-width: 100%;
+  height: 2px;
+  border-radius: 2px;
+  background-color: var(--home-white);
+}
+
+.countdown {
+  display: flex;
+  justify-content: center;
+}
+
+.countdown-unit {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 124px;
+  padding: 0 13px;
+}
+
+/* Divider between units */
+.countdown-unit + .countdown-unit::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 51px;
+  width: 2.5px;
+  height: 38px;
+  border-radius: 2.5px;
+  background-color: #ffffff;
+}
+
+.countdown-number {
+  font-size: 82px;
+  line-height: 1.5;
+  margin-bottom: -20px;
+}
+
+.countdown-label {
+  font-size: 26px;
+  color: var(--home-red);
+}
+
+.countdown-done {
+  font-size: 48px;
+}
+
+/* At Animefest, we have... */
+.home-offers {
+  position: relative;
+  padding: 50px 16px;
+  background-size: cover;
+  background-position: center;
+}
+
+/* Darken the photo to 10% visibility */
+.home-offers::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(11, 11, 11, 0.9);
+}
+
+.offers {
+  position: relative;
+  text-align: center;
+  font-size: clamp(36px, 5vw, 64px);
+  line-height: 1;
+}
+
+.offers-title {
+  font-size: inherit;
+  line-height: 1 !important;
+  margin-bottom: 20px !important;
+}
+
+.offers-item {
+  margin: 0;
+  animation: offers-slide 0.5s ease-out;
+}
+
+@keyframes offers-slide {
+  from {
+    opacity: 0.2;
+    transform: translateY(100%);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Photo gallery */
+.gallery {
+  background-color: #0b0b0b;
+  overflow: hidden;
+}
+
+.gallery-row {
+  height: 150px;
+  overflow: hidden;
+}
+
+.gallery-strip {
+  display: flex;
+  width: max-content;
+  animation: gallery-scroll 40s linear infinite;
+}
+
+.gallery-reverse {
+  animation-direction: reverse;
+}
+
+.gallery-strip img {
+  width: 266px;
+  height: 150px;
+  object-fit: cover;
+}
+
+@keyframes gallery-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Sponsors */
+.home-sponsors {
+  background-color: #1a1a1a;
+  font-size: 22px;
+}
+
+.home-sponsors-title {
+  font-size: clamp(40px, 6vw, 64px);
+  line-height: 1 !important;
+  margin-bottom: 50px !important;
+}
+
+/* FAQ (Figma: Desktop (Home Page) - 3 > FAQ) */
+.home-faq {
+  background-color: var(--home-black);
+  padding: 65px 120px;
+}
+
+.home-faq > * {
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.home-faq .home-heading {
+  padding: 24px 0;
+  margin-bottom: 4px !important;
+}
+
+.faq-item {
+  border-bottom: 1px solid #fff;
+  padding: 4px 0 8px;
+  margin-bottom: 4px;
+}
+
+.faq-question {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 0 4px;
+  font-size: 32px;
+  line-height: 1.5;
+  letter-spacing: 0.64px;
+  color: var(--home-white);
+  cursor: pointer;
+  list-style: none;
+}
+
+.faq-question::-webkit-details-marker {
+  display: none;
+}
+
+.faq-question:hover {
+  color: var(--home-gold);
+}
+
+/* The arrow image points up; flip it to point down while closed, as in Figma */
+.faq-arrow {
+  flex-shrink: 0;
+  width: 24px;
+  height: 17px;
+  margin: 0 4px;
+  transform: scaleY(-1);
+  transition: transform 0.2s ease;
+}
+
+.faq-item[open] .faq-arrow {
+  transform: none;
+}
+
+.faq-answer {
+  margin: 8px 4px 8px;
+  max-width: 1000px;
+  color: var(--home-white);
+}
+
+.faq-answer a {
+  color: var(--home-gold);
+}
+
+@media (max-width: 768px) {
+  .home-faq {
+    padding: 40px 16px;
+  }
+
+  .faq-question {
+    font-size: 22px;
+  }
+}
+
+/* Archive */
+.home-archive {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 32px 20px;
+  max-width: 1100px;
+  margin: 32px auto 0;
+}
+
+.home-archive-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.home-archive-item p {
+  margin: 0;
+}
+
+/* Linked years (past sites on the archive branch): keep the look, fade a little on hover */
+a.home-archive-item {
+  color: inherit;
+  text-decoration: none;
+  transition: opacity 0.15s ease;
+}
+
+a.home-archive-item:hover,
+a.home-archive-item:focus-visible {
+  color: inherit;
+  opacity: 0.75;
+}
+
+.archive-wide {
+  width: 215px;
+}
+
+.archive-square {
+  width: 150px;
+  height: 150px;
+}
+
+.archive-bebas {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 52px;
+  line-height: 1;
+  color: #174c6d;
+}
+
+.archive-fredoka {
+  font-family: "Fredoka", sans-serif;
+  font-weight: 500;
+  font-size: 52px;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: #ffffff;
+}
+
+@media (max-width: 576px) {
+  .countdown-unit {
+    min-width: 0;
+    padding: 0 8px;
+  }
+
+  .countdown-unit + .countdown-unit::before {
+    top: 28px;
+    height: 24px;
+  }
+
+  .countdown-number {
+    font-size: 48px;
+    margin-bottom: -10px;
+  }
+
+  .countdown-label {
+    font-size: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gallery-strip,
+  .offers-item {
+    animation: none;
+  }
+}
+
+/* Navigation Bar */
+.navbar.site-nav{
+  background: linear-gradient(#141414, #1d1d1d 50%, #141414);
+  padding: 32px 0 16px;
+  font-family: "Cal Sans", sans-serif;
+}
+
+.nav-inner { 
+  padding: 0 40px; 
+}
+
+.nav-links {
+  align-items: center;
+  gap: 0;
+}
+
+.logo { 
+  font-family: 'Barlow', sans-serif; 
+  font-size: 3rem;
+  font-weight: 900;
+  color: #fff; 
+  letter-spacing: 0.5px; 
+}
+
+.logo-accent{ 
+  color: #E64D44; 
+} 
+
+.navbar.site-nav .navbar-nav .nav-link,
+.navbar.site-nav .navbar-nav .nav-link.dropdown-toggle {
+  color: #fff;
+  text-transform: uppercase;
+  font-weight: 700;
+  transition: color 0.15s ease;
+}
+
+.navbar.site-nav .navbar-nav .nav-link:hover,
+.navbar.site-nav .navbar-nav .nav-link:focus,
+.navbar.site-nav .navbar-nav .nav-link.show,
+.navbar.site-nav .navbar-nav .nav-link.dropdown-toggle:hover {
+  color: #d9594c;
+}
+
+.nav-button {
+  display: inline-block;
+  padding: 10px 18px;
+  border-radius: 8px;
+  text-align: center;
+  text-transform: uppercase;
+  font-weight: 700;
+  line-height: 1.1;
+  color: #000;
+  cursor: default;
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 12px;
+  margin-left: 24px;
+}
+
+.event-waiver { 
+  background: #f4b942;
+  text-decoration: none;
+}
+
+.event-waiver:hover {
+  background: #FFD782;
+  color: inherit;
+}
+
+.ticket-website { 
+  background: #d9594c;
+  text-decoration: none; 
+}
+
+.ticket-website:hover { 
+  background: #E57B75;
+  color: inherit; 
+}
+
