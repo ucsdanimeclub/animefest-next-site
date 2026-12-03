@@ -12,13 +12,105 @@ body {
   box-sizing: border-box;
 }
 
-.footer {
+/* Site footer (Figma: Desktop (Home Page) - 3 > Footer) */
+.site-footer {
   display: flex;
-  flex: 1;
-  padding: 2rem 0;
-  border-top: 1px solid #eaeaea;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 32px 32px 50px;
+  background: #141111;
+  color: #fff;
+  font-family: "Cal Sans", sans-serif;
+  text-align: center;
+}
+
+.footer-icons {
+  display: flex;
+  flex-wrap: wrap;
   justify-content: center;
   align-items: center;
+  gap: 35px;
+}
+
+.footer-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  transition: opacity 0.15s ease;
+}
+
+.footer-icon:hover,
+.footer-icon:focus-visible {
+  opacity: 0.7;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0 50px;
+}
+
+.footer-link {
+  padding: 8px 26px;
+  font-size: 20px;
+  line-height: 1;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.footer-link:hover,
+.footer-link:focus-visible {
+  color: #d9594c;
+}
+
+/* The logo image has empty space above and below; show only the logo band, as in Figma */
+.footer-logo {
+  width: min(480px, 100%);
+  aspect-ratio: 480 / 101;
+  overflow: hidden;
+}
+
+.footer-logo img {
+  display: block;
+  width: 100%;
+  margin-top: -22.93%;
+}
+
+.footer-copyright {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1;
+  letter-spacing: 0.28px;
+}
+
+@media (max-width: 576px) {
+  .site-footer {
+    padding: 32px 16px 40px;
+  }
+
+  .footer-icons {
+    gap: 14px;
+  }
+
+  .footer-links {
+    gap: 4px 8px;
+  }
+
+  .footer-link {
+    padding: 8px 12px;
+    font-size: 16px;
+  }
+
+  .footer-copyright {
+    line-height: 1.4;
+  }
 }
 
 .landing {
