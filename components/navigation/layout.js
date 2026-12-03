@@ -53,11 +53,13 @@ export default function Layout({children}) {
                 href="https://ewaivers.ucsd.edu/AF2027" 
                 className="nav-button event-waiver"
                 target="_blank"
+                rel ="noopener noreferrer"
                 >Event<br/>Waiver</a>
                 <a
                 href = "https://www.eventbrite.com/e/animefest-2027-tickets-1996419493447" 
                 className="nav-button ticket-website"
                 target="_blank"
+                rel ="noopener noreferrer"
                 >Get<br/>Tickets</a>
                 </div>
             </Nav>
