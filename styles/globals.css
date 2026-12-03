@@ -263,7 +263,8 @@ body {
   inset: 0;
   background-size: cover;
   background-position: center;
-  animation: heroSwitch 10s ease-in-out infinite;
+  /* The fade between this artwork and the logo is off for now (a video transition is planned).
+     To bring the fade back: animation: heroSwitch 10s ease-in-out infinite; */
   z-index: 1;
 }
 
@@ -273,7 +274,9 @@ body {
   flex-direction: column;
   align-items: center;
   gap: 10px;
-  animation: logoSwitch 10s ease-in-out infinite;
+  /* Hidden while the AF27 artwork stays on screen; it still takes up space so the hero keeps its height.
+     To bring the fade back, remove this and use: animation: logoSwitch 10s ease-in-out infinite; */
+  visibility: hidden;
   z-index: 2;
 }
 
@@ -304,7 +307,7 @@ body {
   width: 262px;
 }
 
-/* Animation to switch between AF27 hero and default hero */
+/* Animation to switch between AF27 hero and default hero (not in use right now, see .home-hero-image) */
 @keyframes heroSwitch {
   0%, 40% { opacity: 1; }
   50%, 90% { opacity: 0; }
@@ -548,6 +551,14 @@ body {
   margin: 8px 4px 8px;
   max-width: 1000px;
   color: var(--home-white);
+}
+
+.faq-answer p {
+  margin: 0 0 0.75em;
+}
+
+.faq-answer p:last-child {
+  margin-bottom: 0;
 }
 
 .faq-answer a {
