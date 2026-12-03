@@ -1,4 +1,4 @@
-import {Col, Container, Row} from 'react-bootstrap'
+import {Col, Container, Ratio, Row} from 'react-bootstrap'
 import {useRouter} from 'next/router'
 import BackgroundImage from "../components/index/backgroundimage"
 import Offers from "../components/index/offers"
@@ -77,7 +77,12 @@ export default function Home() {
                 <Container>
                     <Row className="align-items-center g-5">
                         <Col xs={12} lg={6}>
-                            <MyImage src="images/home/recap_2026.png" className="w-100" alt="Animefest 2026 recap"/>
+                            <Ratio aspectRatio="16x9">
+                                <iframe src="https://www.youtube.com/embed/MWkoxgQ2_SI"
+                                        title="Animefest 2026 Recap"
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                        allowFullScreen={true} loading="lazy"/>
+                            </Ratio>
                         </Col>
                         <Col xs={12} lg={6}>
                             <h2 className="home-heading">ABOUT US</h2>
