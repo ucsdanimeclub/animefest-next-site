@@ -6,9 +6,11 @@ import Gallery from "../components/index/gallery"
 import MyImage from "../components/myimage"
 import Countdown from '../components/countdown'
 
-// Past sites are served from the `archive` branch at /<year>/ (2015's site wasn't found).
+// Past sites are served from the `archive` branch at /<year>/.
+// 2015 is hidden until its site is found; add it to the archive branch, then uncomment it
+// (or keep `noSite: true` to show the logo without a link).
 const archive = [
-    {year: 2015, image: "images/home/archive/af15.png", noSite: true},
+    // {year: 2015, image: "images/home/archive/af15.png", noSite: true},
     {year: 2016, text: "ANIMEFEST", className: "archive-bebas"},
     {year: 2017, text: "ANIMEFEST", className: "archive-bebas"},
     {year: 2018, text: "ANIMEFEST", className: "archive-bebas"},
