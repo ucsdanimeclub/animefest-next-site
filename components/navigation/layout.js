@@ -46,7 +46,7 @@ export default function Layout({children}) {
                 </NavDropdown>
                     
                 <NavDropdown title="Sponsor" id="nav-sponsor-dropdown">
-                    <Link href='/sponsors' passHref><NavDropdown.Item>2026 Sponsors</NavDropdown.Item></Link>
+                    <Link href='/sponsors' passHref><NavDropdown.Item>2027 Sponsors</NavDropdown.Item></Link>
                     <Link href='/sponsorship' passHref><NavDropdown.Item>Sponsorship Opportunities</NavDropdown.Item></Link>
                 </NavDropdown>
                 <div className="nav-buttons">

@@ -3,6 +3,8 @@ import {Col, Container, Row} from 'react-bootstrap'
 import BackgroundImage from "../components/index/backgroundimage"
 import MyImage from "../components/myimage"
 
+// 2026 sponsors, kept for reference. The list is hidden until the 2027 sponsors are announced;
+// to show it again, replace the "Coming soon" line below with the commented-out list.
 const sponsors = [
     {
         name: "Associated Students at UC San Diego",
@@ -28,7 +30,7 @@ export default function Sponsors() {
     return (
         <div className="sponsor-page">
             <BackgroundImage src="images/sponsors/sponsors_banner.jpg" className="sponsor-banner">
-                <h1 className="sponsor-title">2026<br/>SPONSORS</h1>
+                <h1 className="sponsor-title">2027<br/>SPONSORS</h1>
                 <MyImage src="images/sponsors/kai26_chibi.png" className="sponsor-chibi" alt="Kai waving"/>
             </BackgroundImage>
 
@@ -36,7 +38,8 @@ export default function Sponsors() {
                 <p className="sponsor-redirect">For information regarding sponsorship, please check out
                     our <Link href="/sponsorship">Sponsorship Opportunities</Link> page.</p>
 
-                {sponsors.map((sponsor) => (
+                <p className="sponsor-coming-soon">Coming soon...</p>
+                {/* {sponsors.map((sponsor) => (
                     <Row key={sponsor.name} className="align-items-center g-5 mb-4">
                         <Col xs={12} md={4} className="text-center">
                             <a href={sponsor.url}>
@@ -48,7 +51,7 @@ export default function Sponsors() {
                             <p className="mb-0">{sponsor.description}</p>
                         </Col>
                     </Row>
-                ))}
+                ))} */}
             </Container>
         </div>
     )
