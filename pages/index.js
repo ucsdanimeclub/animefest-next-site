@@ -5,6 +5,7 @@ import Offers from "../components/index/offers"
 import Gallery from "../components/index/gallery"
 import MyImage from "../components/myimage"
 import Countdown from '../components/countdown'
+import Faq from "../components/index/faq"
 
 // Past sites are served from the `archive` branch at /<year>/.
 // 2015 is hidden until its site is found; add it to the archive branch, then uncomment it
@@ -82,7 +83,7 @@ export default function Home() {
                             <h2 className="home-heading">ABOUT US</h2>
                             <p>Originating all the way back from the late 1990s when we were still called Cal Animage
                                 Beta, our mission has been host an event where animanga lovers, artists, and entertainers
-                                can celebrate what we love! Best of all? The event is free to attend!</p>
+                                can celebrate what we love! Best of all? The event is free to attend if you&apos;re UCSD affiliated!</p>
                             <p>Every year participants go to the Price Center at UCSD to attend discussion and workshop
                                 panels, buy the best artwork, and read hidden gems in the manga library! And of course,
                                 there will be cosplays, festival games, and video games&mdash;all for some otaku fun!</p>
@@ -98,6 +99,8 @@ export default function Home() {
                 <h2 className="home-sponsors-title">SPONSORS</h2>
                 <p className="mb-0">Coming <span className="text-gold">soon...</span></p>
             </section>
+
+            <Faq/>
 
             <section className="home-section text-center" id="archive">
                 <h2 className="home-heading">ARCHIVE</h2>

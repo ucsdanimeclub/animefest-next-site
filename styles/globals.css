@@ -485,6 +485,85 @@ body {
   margin-bottom: 50px !important;
 }
 
+/* FAQ (Figma: Desktop (Home Page) - 3 > FAQ) */
+.home-faq {
+  background-color: var(--home-black);
+  padding: 65px 120px;
+}
+
+.home-faq > * {
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.home-faq .home-heading {
+  padding: 24px 0;
+  margin-bottom: 4px !important;
+}
+
+.faq-item {
+  border-bottom: 1px solid #fff;
+  padding: 4px 0 8px;
+  margin-bottom: 4px;
+}
+
+.faq-question {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 0 4px;
+  font-size: 32px;
+  line-height: 1.5;
+  letter-spacing: 0.64px;
+  color: var(--home-white);
+  cursor: pointer;
+  list-style: none;
+}
+
+.faq-question::-webkit-details-marker {
+  display: none;
+}
+
+.faq-question:hover {
+  color: var(--home-gold);
+}
+
+/* The arrow image points up; flip it to point down while closed, as in Figma */
+.faq-arrow {
+  flex-shrink: 0;
+  width: 24px;
+  height: 17px;
+  margin: 0 4px;
+  transform: scaleY(-1);
+  transition: transform 0.2s ease;
+}
+
+.faq-item[open] .faq-arrow {
+  transform: none;
+}
+
+.faq-answer {
+  margin: 8px 4px 8px;
+  max-width: 1000px;
+  color: var(--home-white);
+}
+
+.faq-answer a {
+  color: var(--home-gold);
+}
+
+@media (max-width: 768px) {
+  .home-faq {
+    padding: 40px 16px;
+  }
+
+  .faq-question {
+    font-size: 22px;
+  }
+}
+
 /* Archive */
 .home-archive {
   display: flex;
