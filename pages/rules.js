@@ -22,7 +22,7 @@ export default function Rules() {
                 <ul className="mb-0">
                     <li>Please show proof of affiliation at door with your UCSD ID.</li>
                 </ul>
-                <p className="mb-0">$8 General Entry</p>
+                <p className="mb-0">$10 General Entry</p>
                 <ul>
                     <li>We will not be taking cash at the door.</li>
                 </ul>

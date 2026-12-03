@@ -550,6 +550,14 @@ body {
   color: var(--home-white);
 }
 
+.faq-answer p {
+  margin: 0 0 0.75em;
+}
+
+.faq-answer p:last-child {
+  margin-bottom: 0;
+}
+
 .faq-answer a {
   color: var(--home-gold);
 }
