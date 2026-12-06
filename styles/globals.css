@@ -307,6 +307,21 @@ body {
   width: 262px;
 }
 
+/* Below 1280px wide, a 720px-tall hero would crop the sides of the 16:9 artwork (on phones only the
+   middle third showed). Size the hero to the artwork instead so the whole picture is visible.
+   The hidden logo is taken out of the layout here so it can't stretch the hero; if the logo fade
+   comes back, revisit this rule. */
+@media (max-width: 1279.98px) {
+  .home-hero {
+    min-height: 0;
+    aspect-ratio: 16 / 9;
+  }
+
+  .home-hero .home-logo {
+    display: none;
+  }
+}
+
 /* Animation to switch between AF27 hero and default hero (not in use right now, see .home-hero-image) */
 @keyframes heroSwitch {
   0%, 40% { opacity: 1; }
